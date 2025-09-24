@@ -1,0 +1,5 @@
+[AutoRun] 
+open=wscript.exe start.vbs 
+action=Iniciar Demo de Ciberseguranca 
+label=CyberDemoPen 
+icon=icon.ico 
